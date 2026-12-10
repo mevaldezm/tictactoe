@@ -1,3 +1,8 @@
+> **This repository is archived.** The project now lives in
+> [oop-with-java/projects/tictactoe](https://github.com/mevaldezm/oop-with-java/tree/main/projects/tictactoe),
+> the code repository of the book *Programación orientada a objetos con Java: Del Código a los Objetos*,
+> with this repository's full history. New changes are made there.
+
 # Tic-Tac-Toe: one game engine, three front ends
 
 The same `GameEngine` runs behind three user interfaces. Each launcher only
